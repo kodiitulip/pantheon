@@ -17,11 +17,24 @@
           include.optional.files = [
             "noctalia.toml"
             "umbriel.toml"
+            "${config.programs.umbriel.package}/share/umbriel/effects/window/scanlines/effect.toml"
+            "${config.programs.umbriel.package}/share/umbriel/effects/animation/reveal/effect.toml"
+            "${config.programs.umbriel.package}/share/umbriel/effects/cursor/trail/effect.toml"
           ];
 
           general = {
             autostart = [ "noctalia" ];
             xwayland_native_resolution = true;
+          };
+
+          effects = {
+            cursor = "trail";
+            in_capture = true;
+          };
+
+          animation = {
+            windows_in.effect = "reveal";
+            windows_out.effect = "reveal";
           };
 
           appearance = {
@@ -120,6 +133,7 @@
                 1080
               ];
               workspaces = [ "stream" ];
+              enabled = false;
             };
           };
 
@@ -411,6 +425,23 @@
               action = "submap reset";
               repeat = false;
             };
+
+            "Mod+Alt+S" = "submap sunshine";
+
+            "submap[sunshine],Left" = {
+              action = "window-move-to-workspace-silent stream --output sunshine";
+              submap = "reset";
+            };
+            "submap[sunshine],Up" = {
+              action = "output-enable sunshine";
+              submap = "reset";
+            };
+            "submap[sunshine],Down" = {
+              action = "output-disable sunshine";
+              submap = "reset";
+            };
+            "submap[sunshine],Escape" = "submap reset";
+
           };
 
           layer_rule = [
@@ -492,22 +523,30 @@
                 "g[tT]humb"
               ];
               default_floating = true;
+              default_floating_size = {
+                width = 0.5;
+                height = 0.6;
+              };
             }
             {
               match.app_id = "^kitty-btop$";
               default_scratchpad = "monitor";
               default_focused = true;
               default_floating_size = {
-                width = 0.8;
-                height = 0.75;
+                width = 0.6;
+                height = 0.65;
               };
+            }
+            {
+              match.app_id = "kitty";
+              window_effect = "scanlines";
             }
             {
               match.app_id = "^zen$";
               default_workspace = 1;
             }
             {
-              match.content_type = "photo";
+              match.is_dialog = true;
               default_floating = true;
             }
             {
