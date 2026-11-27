@@ -129,11 +129,10 @@
             sunshine = {
               mode = "1920x1080@60";
               position = [
-                0
+                1920
                 1080
               ];
               workspaces = [ "stream" ];
-              enabled = false;
             };
           };
 
