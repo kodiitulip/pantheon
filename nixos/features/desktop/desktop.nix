@@ -3,10 +3,14 @@
   flake.nixosModules.desktop =
     { pkgs, config, ... }:
     let
+      inherit (pkgs.stdenv.hostPlatform) system;
       username = config.preferences.user.name;
     in
     {
-      imports = [ inputs.noctalia-greeter.nixosModules.default ];
+      imports = [
+        inputs.noctalia-greeter.nixosModules.default
+        inputs.luciole.nixosModules.default
+      ];
       hardware.i2c.enable = true;
       security = {
         polkit = {
@@ -15,12 +19,12 @@
         };
         rtkit.enable = true;
       };
+      programs.luciole.enable = true;
       services = {
         xserver.enable = true;
         pulseaudio.enable = false;
         gvfs.enable = true;
         gnome.gnome-keyring.enable = true;
-        dbus.packages = with pkgs; [ nautilus ];
         pipewire = {
           enable = true;
           alsa.enable = true;
@@ -52,15 +56,16 @@
           };
         };
       };
-      xdg = {
-        portal = {
-          enable = true;
-          extraPortals = with pkgs; [ xdg-desktop-portal-gtk ];
-        };
-        mime.defaultApplications = {
-          "inode/directory" = [ "nemo.desktop" ];
-          "application/x-gnome-saved-search" = [ "nemo.desktop" ];
-        };
+      xdg.portal = {
+        enable = true;
+        extraPortals = with pkgs; [
+          inputs.luciole.packages.${system}.default
+          xdg-desktop-portal-gtk
+        ];
+        config.common."org.freedesktop.impl.portal.FileChooser" = [
+          "luciole"
+          "gtk"
+        ];
       };
       environment.systemPackages = with pkgs; [
         # Misc Stuff

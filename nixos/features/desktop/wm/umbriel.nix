@@ -192,11 +192,11 @@
             "Mod+Q" = "window-close";
             "Mod+Space" = "spawn noctalia msg panel-toggle launcher";
             "Mod+E" = {
-              action = "spawn nemo";
+              action = "spawn luciole";
               repeat = false;
             };
             "Mod+Alt+Return" = {
-              action = ''spawn kitty --class="kitty-floating"'';
+              action = ''spawn kitty --class "kitty-floating"'';
               repeat = false;
             };
             "Mod+Return" = {
@@ -511,9 +511,19 @@
             }
             {
               match.app_id = [
+                "^dev.noctalia.luciole$"
+                "^nemo$"
+              ];
+              default_floating = true;
+              default_floating_size = {
+                width = 0.8;
+                height = 0.8;
+              };
+            }
+            {
+              match.app_id = [
                 "floating"
-                "nemo"
-                "xdg-desktop-portal-gtk"
+                "^xdg-desktop-portal-gtk$"
                 "^dev.noctalia.Noctalia$"
                 "^dev.noctalia.UmbrielSharePicker$"
                 "^org.gnome.FileRoller$"
