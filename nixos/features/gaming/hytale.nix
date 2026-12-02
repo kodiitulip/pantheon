@@ -28,6 +28,14 @@
               "/etc/profiles/per-user/${user}/bin/"
             ];
           };
+          "com.hypixel.HytaleLauncher".Context = {
+            sockets = [ "x11" ];
+            filesystems = [
+              "/nix/store"
+              "/run/current-system/sw/bin:ro"
+              "/etc/profiles/per-user/${user}/bin/"
+            ];
+          };
         };
       };
     };

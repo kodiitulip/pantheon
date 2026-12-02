@@ -56,16 +56,21 @@
           };
         };
       };
-      xdg.portal = {
-        enable = true;
-        extraPortals = with pkgs; [
-          inputs.luciole.packages.${system}.default
-          xdg-desktop-portal-gtk
-        ];
-        config.common."org.freedesktop.impl.portal.FileChooser" = [
-          "luciole"
-          "gtk"
-        ];
+      xdg = {
+        portal = {
+          enable = true;
+          extraPortals = with pkgs; [
+            inputs.luciole.packages.${system}.default
+            xdg-desktop-portal-gtk
+          ];
+          config.common."org.freedesktop.impl.portal.FileChooser" = [
+            "luciole"
+            "gtk"
+          ];
+        };
+        mime.defaultApplications = {
+          "inode/directory" = [ "dev.noctalia.luciole.desktop" ];
+        };
       };
       environment.systemPackages = with pkgs; [
         # Misc Stuff
