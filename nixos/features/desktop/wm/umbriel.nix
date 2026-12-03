@@ -391,11 +391,6 @@
               repeat = false;
               submap = "reset";
             };
-            "submap[discord],3" = {
-              action = "spawn rootapp";
-              repeat = false;
-              submap = "reset";
-            };
             "submap[discord],Escape" = {
               action = "submap reset";
               repeat = false;

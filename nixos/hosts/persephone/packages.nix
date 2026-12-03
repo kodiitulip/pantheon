@@ -25,7 +25,7 @@
         [
           (discord.override { withVencord = true; })
           vesktop
-          inputs.rootapp.packages.${system}.default
+          # inputs.rootapp.packages.${system}.default
 
           stremio-linux-shell
           r2modman

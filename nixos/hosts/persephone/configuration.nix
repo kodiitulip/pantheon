@@ -19,7 +19,7 @@
 
         desktop
         umbriel
-        niri
+        # niri
 
         gaming
 
