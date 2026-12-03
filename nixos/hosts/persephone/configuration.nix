@@ -18,6 +18,7 @@
         git
 
         desktop
+        noctalia
         umbriel
         # niri
 

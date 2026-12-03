@@ -1,6 +1,6 @@
 { inputs, ... }:
 {
-  flake.nixosModules.niri =
+  flake.nixosModules.noctalia =
     { pkgs, ... }:
     {
       environment.systemPackages = with pkgs; [
