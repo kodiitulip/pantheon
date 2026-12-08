@@ -18,7 +18,6 @@
           plugins = with pkgs.nushellPlugins; [
             formats
             query
-            desktop_notifications
           ];
           interactiveShellInit = ''
             if $env.TERM? != "dumb" {
@@ -49,9 +48,6 @@
             ctq = "ct --quiet";
             ".." = "z ..";
             "..." = "z ../..";
-            "3.." = "z ../../..";
-            "4.." = "z ../../../..";
-            "5.." = "z ../../../../";
           };
         };
         zoxide = {
@@ -84,9 +80,6 @@
             ctq = "ct --quiet";
             ".." = "z ..";
             "..." = "z ../..";
-            "3.." = "z ../../..";
-            "4.." = "z ../../../..";
-            "5.." = "z ../../../../";
           };
 
           settings = {

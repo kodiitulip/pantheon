@@ -28,10 +28,10 @@
       url = "https://launcher.hytale.com/builds/release/linux/amd64/hytale-launcher-latest.flatpak";
       flake = false;
     };
-    # rootapp = {
-    #   url = "github:crazydisi/rootapp-flake";
-    #   inputs.nixpkgs.follows = "nixpkgs";
-    # };
+    yapfast = {
+      url = "github:yapfast/yapfast";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     proton-cachyos = {
       url = "github:Daaboulex/proton-cachyos-nix";
       inputs.nixpkgs.follows = "nixpkgs";
