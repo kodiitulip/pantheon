@@ -181,7 +181,6 @@
 
             "Mod+M" = "window-restore-minimized";
             "Mod+Shift+M" = "window-minimize";
-            "Mod+Alt+M" = "scratchpad-toggle minimize";
 
             "Mod+Shift+W" = {
               action = "spawn noctalia msg panel-toggle wallpaper";
@@ -419,23 +418,6 @@
               action = "submap reset";
               repeat = false;
             };
-
-            "Mod+Alt+S" = "submap sunshine";
-
-            "submap[sunshine],Left" = {
-              action = "window-move-to-workspace-silent stream --output sunshine";
-              submap = "reset";
-            };
-            "submap[sunshine],Up" = {
-              action = "output-enable sunshine";
-              submap = "reset";
-            };
-            "submap[sunshine],Down" = {
-              action = "output-disable sunshine";
-              submap = "reset";
-            };
-            "submap[sunshine],Escape" = "submap reset";
-
           };
 
           layer_rule = [
@@ -591,10 +573,6 @@
           ];
 
           scratchpad = [
-            {
-              name = "minimize";
-              hide_when_empty = true;
-            }
             {
               name = "monitor";
               hide_when_empty = true;
