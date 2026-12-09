@@ -55,12 +55,20 @@
           KERNEL=="hidraw*", SUBSYSTEM=="hidraw", ATTRS{idVendor}=="054c", ATTRS{idProduct}=="09cc", MODE="0666"
           KERNEL=="hidraw*", SUBSYSTEM=="hidraw", KERNELS=="0005:054C:09CC.*", MODE="0666"
         '';
-        flatpak.packages = [
-          {
-            appId = "org.vinegarhq.Sober";
-            origin = "flathub";
-          }
-        ];
+        flatpak = {
+          packages = [
+            {
+              appId = "org.vinegarhq.Sober";
+              origin = "flathub";
+            }
+          ];
+          overrides.settings."org.vinegarhq.Sober".Context = {
+            sockets = [
+              "x11"
+              "!wayland"
+            ];
+          };
+        };
       };
 
       environment.sessionVariables = {
