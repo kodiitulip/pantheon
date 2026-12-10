@@ -120,10 +120,10 @@
               focus_at_startup = true;
             };
             HDMI-A-1 = {
-              mode = "1440x900@75";
+              mode = "1600x900@75";
               position = [
                 1920
-                0
+                180
               ];
             };
             sunshine = {

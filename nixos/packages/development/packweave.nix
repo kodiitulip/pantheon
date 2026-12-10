@@ -9,11 +9,11 @@
         in
         mkDerivation rec {
           pname = "packweave";
-          version = "2.0.1";
+          version = "2.1.0";
 
           src = fetchurl {
             url = "https://github.com/packweavers/packweave/releases/download/v${version}/packweave-linux-amd64.deb";
-            hash = "sha256-Yex01fI1rRIbcRXZT3RKz17vUIVPi/kDBwTD2gl54Vo=";
+            hash = "sha256-Zcq6lKpur5pmFkilGnIRYp75e7dyB855WoCuOXVCSTQ=";
           };
 
           dontConfigure = true;
