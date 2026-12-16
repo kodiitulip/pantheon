@@ -127,7 +127,7 @@
               ];
             };
             sunshine = {
-              mode = "1920x1080@60";
+              mode = "1280x720@60";
               position = [
                 1920
                 1080
@@ -453,9 +453,10 @@
                 "^steam_app_"
                 "[mM]inecraft"
                 "[hH]ytale"
+                "[vV]intage[sS]tory"
               ];
               default_output = "sunshine";
-              default_workspace = "stream";
+              default_workspace = 10;
               default_fullscreen = true;
             }
             {
@@ -468,6 +469,7 @@
               match.app_id = "^spotify$";
               default_output = "sunshine";
               default_fullscreen = true;
+              default_workspace = 1;
             }
             {
               match.title = "^(Picture-in-Picture|Picture in picture)$";

@@ -1,4 +1,4 @@
-{ inputs, self, ... }:
+{ self, ... }:
 {
   flake.nixosModules.persephone =
     { pkgs, config, ... }:
@@ -25,7 +25,6 @@
         [
           (discord.override { withVencord = true; })
           vesktop
-          inputs.yapfast.packages.${system}.default
 
           stremio-linux-shell
           r2modman

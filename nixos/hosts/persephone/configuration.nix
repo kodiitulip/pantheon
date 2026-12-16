@@ -23,6 +23,7 @@
         # niri
 
         gaming
+        development
 
         obs-studio
         music
@@ -55,12 +56,14 @@
           ];
         };
       };
-
-      preferences.user = {
-        enable = true;
-        enableHjemUser = true;
-        name = "kodie";
-        face = ./avatar.png;
+      preferences = {
+        user = {
+          enable = true;
+          enableHjemUser = true;
+          name = "kodie";
+          face = ./avatar.png;
+        };
+        android-dev-kit.enable = false;
       };
 
       hjem.users.${username}.rum.programs.git = {
