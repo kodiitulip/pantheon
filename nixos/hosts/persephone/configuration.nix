@@ -30,6 +30,17 @@
         art
       ];
 
+      nixpkgs.overlays = [
+        (final: prev: {
+          python3 = prev.python3 // {
+            doc = prev.python3.doc.overrideAttrs (old: {
+              preBuildSphinx = ''
+                [ -e tools ] || ln -s Doc/tools tools
+              '';
+            });
+          };
+        })
+      ];
       networking.hostName = "persephone";
       services = {
         hardware.openrgb = {

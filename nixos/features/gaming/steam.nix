@@ -76,7 +76,7 @@
       };
       environment.systemPackages = with pkgs; [
         python314Packages.ds4drv
-        steamcmd
+        # steamcmd
       ];
       hjem.users.${username}.packages =
         with pkgs;
