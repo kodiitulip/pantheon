@@ -1,629 +1,670 @@
-[audio]
-  sound_volume = 0.099999997764825821
-
 [backdrop]
-  enabled = true
+enabled = true
 
 [bar]
-  order = ["default"]
+order = [ "default" ]
 
-[bar.default]
-  border            = "primary"
-  border_width      = 2.0
-  capsule_radius    = 0
-  capsule_thickness = 0.59999999031424522
-  end               = ["media", "group:g1", "cat", "session"]
-  font_weight       = 400
-  margin_edge       = 3
-  margin_ends       = 4
-  padding           = 8
-  panel_overlap     = 2
-  position          = "left"
-  radius            = 0
-  scale             = 0.70000000298023224
-  shadow            = false
-  start             = ["group:g2", "workspaces"]
-  thickness         = 28
-  widget_spacing    = 8
+    [bar.default]
+    border = "primary"
+    border_width = 2.0
+    capsule_radius = 0
+    capsule_thickness = 0.5999999903142452
+    end = [ "media", "group:g1", "cat", "session" ]
+    font_weight = 400
+    margin_ends = 4
+    padding = 8
+    panel_overlap = 2
+    position = "left"
+    radius = 0
+    scale = 0.7000000029802322
+    shadow = false
+    start = [ "group:g2", "workspaces" ]
+    thickness = 28
+    widget_spacing = 8
 
-[bar.default.dead_zone.actions]
-  middle      = "settings-toggle bar"
-  scroll_down = "workspace-switch next"
-  scroll_up   = "workspace-switch prev"
+        [bar.default.dead_zone.actions]
+        middle = "settings-toggle bar"
+        scroll_down = "workspace-switch next"
+        scroll_up = "workspace-switch prev"
 
-[bar.default.monitor.HDMI-A-1]
-  position = "right"
+        [bar.default.monitor."VIE PRECISION 0000000000001"]
 
-[[bar.default.capsule_group]]
-  accordion           = false
-  accordion_direction = "end"
-  border              = ""
-  border_width        = 0.0
-  enabled             = true
-  fill                = "surface_container_highest"
-  id                  = "g1"
-  members             = ["tray", "notifications", "network", "bluetooth", "volume", "brightness", "widget"]
-  opacity             = 0.40000000596046448
-  padding             = 8.0
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border = ""
+        border_width = 0.0
+        enabled = true
+        fill = "surface_container_highest"
+        id = "g1"
+        members = [ "tray", "notifications", "network", "bluetooth", "volume", "brightness", "widget" ]
+        opacity = 0.4000000059604645
+        padding = 8.0
 
-[[bar.default.capsule_group]]
-  accordion           = false
-  accordion_direction = "end"
-  border_width        = 2.0
-  enabled             = true
-  fill                = "surface"
-  id                  = "g2"
-  members             = ["launcher", "clipboard"]
-  opacity             = 0.40000000596046448
-  padding             = 4.0
+        [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 2.0
+        enabled = true
+        fill = "surface"
+        id = "g2"
+        members = [ "launcher", "clipboard" ]
+        opacity = 0.4000000059604645
+        padding = 4.0
 
 [brightness]
-  enable_ddcutil     = true
-  minimum_brightness = 0.14999999664723873
+enable_ddcutil = true
+minimum_brightness = 0.14999999664723873
 
 [calendar]
-  enabled = true
+enabled = true
 
-[calendar.account.personal_google]
-  color = "hover"
-  name  = "Kodie Google Calendar"
-  type  = "google"
+    [calendar.account.personal_google]
+    color = "hover"
+    name = "Kodie Google Calendar"
+    type = "google"
 
 [desktop_widgets]
-  schema_version = 2
-  widget_order   = ["desktop-widget-0000000000000003", "desktop-widget-0000000000000002", "desktop-widget-0000000000000005", "desktop-widget-0000000000000006"]
+schema_version = 2
+widget_order = [
+    "desktop-widget-0000000000000003",
+    "desktop-widget-0000000000000002",
+    "desktop-widget-0000000000000005",
+    "desktop-widget-0000000000000006"
+]
 
-[desktop_widgets.grid]
-  cell_size      = 16
-  major_interval = 4
-  visible        = true
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
 
-[desktop_widgets.widget.desktop-widget-0000000000000002]
-  box_height       = 144.0
-  box_width        = 368.0
-  cx               = 784.00006103515625
-  cy               = 810.00006103515625
-  output           = "HDMI-A-1"
-  placement_height = 900.0
-  placement_width  = 1600.0
-  rotation         = 0.0
-  type             = "media_player"
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 144.0
+    box_width = 368.0
+    cx = 940.8001098632812
+    cy = 972.0001220703125
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "media_player"
 
-[desktop_widgets.widget.desktop-widget-0000000000000002.settings]
-  background         = false
-  background_opacity = 0.40000000000000002
-  background_padding = 0
-  background_radius  = 0
-  hide_when_no_media = true
-  layout             = "horizontal"
-  shadow             = true
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        background = false
+        background_opacity = 0.4
+        background_padding = 0
+        background_radius = 0
+        hide_when_no_media = true
+        layout = "horizontal"
+        shadow = true
 
-[desktop_widgets.widget.desktop-widget-0000000000000003]
-  box_height       = 336.0
-  box_width        = 1600.0
-  cx               = 832.0001220703125
-  cy               = 900.0
-  output           = "HDMI-A-1"
-  placement_height = 900.0
-  placement_width  = 1600.0
-  rotation         = 0.0
-  type             = "audio_visualizer"
+    [desktop_widgets.widget.desktop-widget-0000000000000003]
+    box_height = 336.0
+    box_width = 1600.0
+    cx = 998.4002075195312
+    cy = 1080.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "audio_visualizer"
 
-[desktop_widgets.widget.desktop-widget-0000000000000003.settings]
-  background     = false
-  bands          = 32
-  mirrored       = true
-  show_when_idle = false
+        [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
+        background = false
+        bands = 32
+        mirrored = true
+        show_when_idle = false
 
-[desktop_widgets.widget.desktop-widget-0000000000000005]
-  box_height       = 464.0
-  box_width        = 1904.0
-  cx               = 960.0
-  cy               = 1080.0
-  output           = "DP-1"
-  placement_height = 1080.0
-  placement_width  = 1920.0
-  rotation         = 0.0
-  type             = "audio_visualizer"
+    [desktop_widgets.widget.desktop-widget-0000000000000005]
+    box_height = 464.0
+    box_width = 1904.0
+    cx = 960.0
+    cy = 1080.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "audio_visualizer"
 
-[desktop_widgets.widget.desktop-widget-0000000000000005.settings]
-  background     = false
-  bands          = 32
-  reversed       = false
-  show_wave      = false
-  show_when_idle = true
+        [desktop_widgets.widget.desktop-widget-0000000000000005.settings]
+        background = false
+        bands = 32
+        reversed = false
+        show_wave = false
+        show_when_idle = true
 
-[desktop_widgets.widget.desktop-widget-0000000000000006]
-  box_height       = 112.0
-  box_width        = 128.0
-  cx               = 1844.0
-  cy               = 1012.0
-  output           = "DP-1"
-  placement_height = 1080.0
-  placement_width  = 1920.0
-  rotation         = 0.0
-  type             = "sticker"
+    [desktop_widgets.widget.desktop-widget-0000000000000006]
+    box_height = 112.0
+    box_width = 128.0
+    cx = 1844.0
+    cy = 1012.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "sticker"
 
-[desktop_widgets.widget.desktop-widget-0000000000000006.settings]
-  background = false
-  image_path = "/home/kodie/Pictures/Stickers/blinker-bow.webp"
-  opacity    = 1.0
+        [desktop_widgets.widget.desktop-widget-0000000000000006.settings]
+        background = false
+        image_path = "/home/kodie/Pictures/Stickers/blinker-bow.webp"
+        opacity = 1.0
 
 [dock]
-  active_monitor_only  = true
-  auto_hide            = true
-  background_opacity   = 0.99999997764825821
-  border               = "on_surface_variant"
-  border_width         = 2.0
-  concave_edge_corners = false
-  enabled              = true
-  icon_size            = 24
-  inactive_opacity     = 0.99999997764825821
-  item_spacing         = 8
-  magnification_scale  = 1.1500000022351742
-  main_axis_padding    = 8
-  margin_edge          = 2
-  pinned               = ["zen", "steam"]
-  radius               = 0
-  reserve_space        = false
-  shadow               = false
+active_monitor_only = true
+auto_hide = true
+background_opacity = 0.9999999776482582
+border = "on_surface_variant"
+border_width = 2.0
+concave_edge_corners = false
+enabled = true
+icon_size = 24
+inactive_opacity = 0.9999999776482582
+item_spacing = 8
+magnification_scale = 1.1500000022351742
+main_axis_padding = 8
+margin_edge = 2
+pinned = [ "zen", "steam" ]
+radius = 0
+reserve_space = false
+shadow = false
 
 [hot_corners]
-  enabled = true
+enabled = true
 
-[hot_corners.top_right]
-  action = "launcher"
+    [hot_corners.top_right]
+    action = "launcher"
 
 [location]
-  auto_locate = true
+auto_locate = true
 
 [lockscreen]
-  blurred_desktop      = true
-  grace_period_seconds = 3
+blurred_desktop = true
+grace_period_seconds = 3
 
 [lockscreen_widgets]
-  enabled        = true
-  schema_version = 2
-  widget_order   = ["lockscreen-widget-0000000000000005", "lockscreen-login-box@WL-1", "lockscreen-login-box@HDMI-A-1", "lockscreen-widget-0000000000000001", "lockscreen-widget-0000000000000002", "lockscreen-login-box@DP-1", "lockscreen-login-box@sunshine", "lockscreen-widget-0000000000000003", "lockscreen-widget-0000000000000004"]
+enabled = true
+schema_version = 2
+widget_order = [
+    "lockscreen-widget-0000000000000005",
+    "lockscreen-login-box@WL-1",
+    "lockscreen-login-box@HDMI-A-1",
+    "lockscreen-widget-0000000000000001",
+    "lockscreen-widget-0000000000000002",
+    "lockscreen-login-box@DP-1",
+    "lockscreen-login-box@sunshine",
+    "lockscreen-widget-0000000000000003",
+    "lockscreen-widget-0000000000000004"
+]
 
-[lockscreen_widgets.grid]
-  cell_size      = 16
-  major_interval = 4
-  visible        = true
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
 
-[lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
-  box_height       = 70.0
-  box_width        = 400.0
-  cx               = 960.0
-  cy               = 959.0
-  output           = "DP-1"
-  placement_height = 1080.0
-  placement_width  = 1920.0
-  rotation         = 0.0
-  type             = "login_box"
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.0
+    cy = 959.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
 
-[lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
-  background_color     = "surface_container"
-  background_opacity   = 0.88
-  background_radius    = 12.0
-  center_password_text = true
-  input_opacity        = 1.0
-  input_radius         = 0.0
-  layout               = "compact"
-  show_caps_lock       = true
-  show_keyboard_layout = true
-  show_login_button    = true
-  show_media           = true
-  show_media_controls  = true
-  show_password_reveal = true
-  show_session_buttons = true
-  show_unlock_hint     = true
-  show_weather         = true
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = true
+        input_opacity = 1.0
+        input_radius = 0.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
-[lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
-  box_height       = 70.0
-  box_width        = 400.0
-  cx               = 800.00018310546875
-  cy               = 718.0
-  output           = "HDMI-A-1"
-  placement_height = 900.0
-  placement_width  = 1600.0
-  rotation         = 0.0
-  type             = "login_box"
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 70.0
+    box_width = 400.0
+    cx = 960.000244140625
+    cy = 861.6000366210938
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
 
-[lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
-  background_color     = "surface_container"
-  background_opacity   = 1.0
-  background_radius    = 0.0
-  center_password_text = true
-  input_opacity        = 1.0
-  input_radius         = 6.0
-  layout               = "compact"
-  show_caps_lock       = true
-  show_keyboard_layout = true
-  show_login_button    = true
-  show_media           = true
-  show_media_controls  = true
-  show_password_reveal = true
-  show_session_buttons = true
-  show_unlock_hint     = false
-  show_weather         = true
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 1.0
+        background_radius = 0.0
+        center_password_text = true
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "compact"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = true
 
-[lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
-  box_height       = 196.0
-  box_width        = 810.0
-  cx               = 780.0
-  cy               = 706.0
-  output           = "WL-1"
-  placement_height = 888.0
-  placement_width  = 1560.0
-  rotation         = 0.0
-  type             = "login_box"
+    [lockscreen_widgets.widget."lockscreen-login-box@WL-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 780.0
+    cy = 706.0
+    output = "WL-1"
+    placement_height = 888.0
+    placement_width = 1560.0
+    rotation = 0.0
+    type = "login_box"
 
-[lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
-  background_color     = "surface_container"
-  background_opacity   = 0.88
-  background_radius    = 12.0
-  center_password_text = false
-  input_opacity        = 1.0
-  input_radius         = 6.0
-  layout               = "regular"
-  show_caps_lock       = true
-  show_keyboard_layout = true
-  show_login_button    = true
-  show_media           = true
-  show_media_controls  = true
-  show_password_reveal = true
-  show_session_buttons = true
-  show_unlock_hint     = true
-  show_weather         = true
+        [lockscreen_widgets.widget."lockscreen-login-box@WL-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
-[lockscreen_widgets.widget."lockscreen-login-box@sunshine"]
-  box_height       = 196.0
-  box_width        = 810.0
-  cx               = 960.0
-  cy               = 898.0
-  output           = "sunshine"
-  placement_height = 1080.0
-  placement_width  = 1920.0
-  rotation         = 0.0
-  type             = "login_box"
+    [lockscreen_widgets.widget."lockscreen-login-box@sunshine"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "sunshine"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
 
-[lockscreen_widgets.widget."lockscreen-login-box@sunshine".settings]
-  background_color     = "surface_container"
-  background_opacity   = 0.88
-  background_radius    = 12.0
-  center_password_text = false
-  input_opacity        = 1.0
-  input_radius         = 6.0
-  layout               = "regular"
-  show_caps_lock       = true
-  show_keyboard_layout = true
-  show_login_button    = true
-  show_media           = true
-  show_media_controls  = true
-  show_password_reveal = true
-  show_session_buttons = true
-  show_unlock_hint     = true
-  show_weather         = true
+        [lockscreen_widgets.widget."lockscreen-login-box@sunshine".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
-  box_height       = 368.0
-  box_width        = 1600.0
-  cx               = 800.00018310546875
-  cy               = 890.0
-  output           = "HDMI-A-1"
-  placement_height = 900.0
-  placement_width  = 1600.0
-  rotation         = 0.0
-  type             = "audio_visualizer"
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
+    box_height = 368.0
+    box_width = 1600.0
+    cx = 960.000244140625
+    cy = 1068.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "audio_visualizer"
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
-  background     = false
-  bands          = 32
-  show_when_idle = true
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000001.settings]
+        background = false
+        bands = 32
+        show_when_idle = true
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
-  box_height       = 112.0
-  box_width        = 256.0
-  cx               = 800.00018310546875
-  cy               = 74.0
-  output           = "HDMI-A-1"
-  placement_height = 900.0
-  placement_width  = 1600.0
-  rotation         = 0.0
-  type             = "clock"
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000002]
+    box_height = 112.0
+    box_width = 256.0
+    cx = 960.000244140625
+    cy = 88.80000305175781
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "clock"
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
-  background  = false
-  center_text = true
-  clock_style = "digital"
-  shadow      = true
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000002.settings]
+        background = false
+        center_text = true
+        clock_style = "digital"
+        shadow = true
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
-  box_height       = 176.0
-  box_width        = 432.0
-  cx               = 960.0
-  cy               = 540.0
-  output           = "DP-1"
-  placement_height = 1080.0
-  placement_width  = 1920.0
-  rotation         = 0.0
-  type             = "media_player"
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
+    box_height = 176.0
+    box_width = 432.0
+    cx = 960.0
+    cy = 540.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "media_player"
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
-  album_art_background = true
-  album_art_blur       = 4
-  audio_visualizer     = false
-  background           = true
-  background_padding   = 8
-  background_radius    = 0
-  hide_when_no_media   = false
-  layout               = "horizontal"
-  shadow               = false
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000003.settings]
+        album_art_background = true
+        album_art_blur = 4
+        audio_visualizer = false
+        background = true
+        background_padding = 8
+        background_radius = 0
+        hide_when_no_media = false
+        layout = "horizontal"
+        shadow = false
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
-  box_height       = 80.0
-  box_width        = 80.0
-  cx               = 1032.0
-  cy               = 396.0
-  output           = "DP-1"
-  placement_height = 1080.0
-  placement_width  = 1920.0
-  rotation         = 0.0
-  type             = "sticker"
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
+    box_height = 80.0
+    box_width = 80.0
+    cx = 1032.0
+    cy = 396.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "sticker"
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000004.settings]
-  background         = true
-  background_color   = "primary_container"
-  background_padding = 2
-  background_radius  = 0
-  image_path         = "/home/kodie/Pictures/Stickers/blinker-bow.webp"
-  opacity            = 1.0
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000004.settings]
+        background = true
+        background_color = "primary_container"
+        background_padding = 2
+        background_radius = 0
+        image_path = "/home/kodie/Pictures/Stickers/blinker-bow.webp"
+        opacity = 1.0
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000005]
-  box_height       = 0.0
-  box_width        = 0.0
-  cx               = 960.0
-  cy               = 326.0
-  output           = "DP-1"
-  placement_height = 1080.0
-  placement_width  = 1920.0
-  rotation         = 0.0
-  type             = "sticker"
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000005]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 960.0
+    cy = 326.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "sticker"
 
-[lockscreen_widgets.widget.lockscreen-widget-0000000000000005.settings]
-  background_color   = "primary_container"
-  background_padding = 2
-  background_radius  = 0
-  image_path         = "/home/kodie/pantheon/nixos/hosts/persephone/avatar.png"
-  opacity            = 1.0
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000005.settings]
+        background_color = "primary_container"
+        background_padding = 2
+        background_radius = 0
+        image_path = "/home/kodie/pantheon/nixos/hosts/persephone/avatar.png"
+        opacity = 1.0
 
 [notification]
-  background_opacity      = 0.79999998211860657
-  border_color            = "surface"
-  border_width            = 2.0
-  follow_focused_output   = true
-  history_retention_hours = 24
-  newest_on_edge          = true
-  offset_x                = 2
-  offset_y                = 2
-  position                = "bottom_right"
-  scale                   = 0.7500000037252903
-  width                   = 270
+background_opacity = 0.7999999821186066
+border_color = "surface"
+border_width = 2.0
+follow_focused_output = true
+history_retention_hours = 24
+newest_on_edge = true
+offset_x = 2
+offset_y = 2
+position = "bottom_right"
+scale = 0.7500000037252903
+width = 270
 
 [osd]
-  background_opacity = 0.99999997764825821
+background_opacity = 0.9999999776482582
 
 [plugin_settings."notoxus/media-island"]
-  auto_show = true
+auto_show = true
 
 [plugins]
-  auto_update = "all"
-  enabled     = ["jubii/color-picker", "dotnetrob/cat", "radimous/prismlauncher-instances", "cleboost/zed-provider", "ramosdetrigo/godot-provider", "knyrps/nix-search"]
+auto_update = "all"
+enabled = [
+    "jubii/color-picker",
+    "dotnetrob/cat",
+    "radimous/prismlauncher-instances",
+    "cleboost/zed-provider",
+    "ramosdetrigo/godot-provider",
+    "knyrps/nix-search"
+]
 
-[[plugins.source]]
-  kind     = "git"
-  location = "https://github.com/noctalia-dev/official-plugins"
-  name     = "official"
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/official-plugins"
+    name = "official"
 
-[[plugins.source]]
-  kind     = "git"
-  location = "https://github.com/noctalia-dev/community-plugins"
-  name     = "community"
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/noctalia-dev/community-plugins"
+    name = "community"
 
-[[plugins.source]]
-  kind     = "git"
-  location = "https://github.com/ramosdetrigo/noctalia-plugins"
-  name     = "jubii"
+    [[plugins.source]]
+    kind = "git"
+    location = "https://github.com/ramosdetrigo/noctalia-plugins"
+    name = "jubii"
 
 [shell]
-  app_icon_color                           = "on_surface"
-  avatar_path                              = "/home/kodie/.face.icon"
-  circular_avatar                          = false
-  clipboard_image_action_command           = "krita {path}"
-  corner_radius_scale                      = 0.0
-  font_family                              = "Minecraftia"
-  niri_overview_type_to_launch_enabled     = true
-  password_style                           = "random"
-  polkit_agent                             = true
-  popup_shadows                            = false
-  screen_time_enabled                      = true
-  settings_window_translucent              = true
-  umbriel_audio_provider_enabled           = true
-  umbriel_overview_close_on_launch_enabled = true
-  umbriel_overview_type_to_launch_enabled  = true
+app_icon_color = "on_surface"
+avatar_path = "/home/kodie/.face.icon"
+circular_avatar = false
+clipboard_image_action_command = "krita {path}"
+corner_radius_scale = 0.0
+font_family = "Minecraftia"
+niri_overview_type_to_launch_enabled = true
+password_style = "random"
+polkit_agent = true
+popup_shadows = false
+screen_time_enabled = true
+settings_window_translucent = true
+umbriel_audio_provider_enabled = true
+umbriel_overview_close_on_launch_enabled = true
+umbriel_overview_type_to_launch_enabled = true
 
-[shell.greeter_sync]
-  auto_sync = true
+    [shell.greeter_sync]
+    auto_sync = true
 
-[shell.launcher]
-  category_icons_only = true
-  default_view        = "pinned"
-  pinned              = ["zen", "dev.noctalia.luciole", "md.obsidian.Obsidian", "vesktop", "org.prismlauncher.PrismLauncher", "steam"]
-  show_app_actions    = true
-  show_session_button = false
-  width               = 700
+    [shell.launcher]
+    category_icons_only = true
+    default_view = "pinned"
+    pinned = [ "zen", "dev.noctalia.luciole", "md.obsidian.Obsidian", "vesktop", "org.prismlauncher.PrismLauncher", "steam" ]
+    show_app_actions = true
+    show_session_button = false
+    width = 700
 
-[shell.launcher.providers.calculator]
-  global = true
+        [shell.launcher.providers.calculator]
+        global = true
 
-[shell.launcher.providers.emoji]
-  global = false
+        [shell.launcher.providers.emoji]
+        global = false
 
-[shell.launcher.providers.panels]
-  global = false
+        [shell.launcher.providers.panels]
+        global = false
 
-[shell.launcher.providers.session]
-  global = false
+        [shell.launcher.providers.session]
+        global = false
 
-[shell.launcher.providers.wallpaper]
-  global = false
+        [shell.launcher.providers.wallpaper]
+        global = false
 
-[shell.launcher.providers.windows]
-  global = true
+        [shell.launcher.providers.windows]
+        global = true
 
-[shell.mpris]
-  blacklist = ["Mozilla zen"]
+    [shell.mpris]
+    blacklist = [ "Mozilla zen" ]
 
-[shell.panel]
-  border_color        = "primary"
-  clipboard_placement = "attached"
-  shadow              = false
+    [shell.panel]
+    border_color = "primary"
+    clipboard_placement = "attached"
+    shadow = false
 
-[shell.screenshot]
-  annotate                   = true
-  confirm_region             = true
-  region_modifier            = "super"
-  show_cursor                = true
-  skip_annotate_on_copy_save = true
+    [shell.screenshot]
+    annotate = true
+    confirm_region = true
+    region_modifier = "super"
+    show_cursor = true
+    skip_annotate_on_copy_save = true
 
-[shell.session]
-  grid         = true
-  grid_columns = 2
+    [shell.session]
+    grid = true
+    grid_columns = 2
 
-[[shell.session.actions]]
-  action            = "lock"
-  countdown_seconds = 0.0
-  enabled           = true
-  shortcut          = "1"
-  variant           = "default"
+        [[shell.session.actions]]
+        action = "lock"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "1"
+        variant = "default"
 
-[[shell.session.actions]]
-  action            = "logout"
-  countdown_seconds = 0.0
-  enabled           = true
-  shortcut          = "2"
-  variant           = "default"
+        [[shell.session.actions]]
+        action = "logout"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "2"
+        variant = "default"
 
-[[shell.session.actions]]
-  action            = "reboot"
-  countdown_seconds = 0.0
-  enabled           = true
-  shortcut          = "3"
-  variant           = "default"
+        [[shell.session.actions]]
+        action = "reboot"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "3"
+        variant = "default"
 
-[[shell.session.actions]]
-  action            = "shutdown"
-  countdown_seconds = 0.0
-  enabled           = true
-  shortcut          = "4"
-  variant           = "destructive"
+        [[shell.session.actions]]
+        action = "shutdown"
+        countdown_seconds = 0.0
+        enabled = true
+        shortcut = "4"
+        variant = "destructive"
 
-[[shell.session.actions]]
-  action            = "lock_and_suspend"
-  countdown_seconds = 0.0
-  enabled           = true
-  label             = "Suspend"
-  shortcut          = "5"
-  variant           = "default"
+        [[shell.session.actions]]
+        action = "lock_and_suspend"
+        countdown_seconds = 0.0
+        enabled = true
+        label = "Suspend"
+        shortcut = "5"
+        variant = "default"
 
 [theme]
-  builtin          = "Rosé Pine"
-  custom_palette   = "the-owl-house-sft"
-  mode             = "dark"
-  source           = "wallpaper"
-  wallpaper_scheme = "soft"
+builtin = "Rosé Pine"
+custom_palette = "the-owl-house-sft"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "soft"
 
-[theme.templates]
-  builtin_ids   = ["btop", "gtk3", "gtk4", "helix", "kcolorscheme", "kitty", "luciole", "qt", "umbriel"]
-  community_ids = ["pear-desktop", "spicetify-noctalia", "discord", "yapfast", "inkscape", "lazyvim", "micro", "obsidian", "zed", "prismlauncher", "obs", "papirus-icons", "lazygit", "yazi"]
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "helix", "kcolorscheme", "kitty", "luciole", "qt", "umbriel" ]
+    community_ids = [
+        "pear-desktop",
+        "spicetify-noctalia",
+        "discord",
+        "yapfast",
+        "inkscape",
+        "lazyvim",
+        "micro",
+        "obsidian",
+        "zed",
+        "prismlauncher",
+        "obs",
+        "papirus-icons",
+        "lazygit",
+        "yazi"
+    ]
 
-[theme.templates.user]
-  obsidian_extra = { input_path = "comunity-templates/obsidian/obsidian.css", output_path = "~/Projects/Web/eclipsia-wiki/src/content/.obsidian/snippets/noctalia.css" }
+        [theme.templates.user]
+        obsidian_extra = { input_path = "comunity-templates/obsidian/obsidian.css", output_path = "~/Projects/Web/eclipsia-wiki/src/content/.obsidian/snippets/noctalia.css" }
 
 [wallpaper]
-  directory             = "/home/kodie/Pictures/Wallpapers"
-  fill_color            = "primary"
-  transition_on_startup = true
+directory = "/home/kodie/Pictures/Wallpapers"
+fill_color = "primary"
+transition_on_startup = true
 
-[wallpaper.automation]
-  recursive = true
+    [wallpaper.automation]
+    recursive = true
 
-[wallpaper.default]
-  path = "/home/kodie/Pictures/Wallpapers/Horizontal/RainWorld/migration.png"
+    [wallpaper.default]
+    path = "/home/kodie/Pictures/Wallpapers/Horizontal/RainWorld/migration.png"
+
+    [wallpaper.last]
+    path = "/home/kodie/Pictures/Wallpapers/Horizontal/RainWorld/migration.png"
+
+    [wallpaper.monitors.DP-1]
+    path = "/home/kodie/Pictures/Wallpapers/Horizontal/RainWorld/migration.png"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/kodie/Pictures/Wallpapers/Horizontal/WitchHatAtelier/under-the-open-skies.jpg"
 
 [weather]
-  effects = false
+effects = false
 
 [widget.audio_visualizer]
-  mirrored = false
-  width    = 225
+mirrored = false
+width = 225
 
 [widget.brightness]
-  enabled    = false
-  show_label = false
+enabled = false
+show_label = false
 
 [widget.cat]
-  cat_color = "primary"
-  type      = "dotnetrob/cat:cat"
+cat_color = "primary"
+type = "dotnetrob/cat:cat"
 
 [widget.clock]
-  format          = "{:%H 𜺽 %M}"
-  tooltip_format  = "{:%H : %M : %S}"
-  vertical_format = "{:%H\\n 𜺽 \\n%M}"
+format = "{:%H 𜺽 %M}"
+tooltip_format = "{:%H : %M : %S}"
+vertical_format = "{:%H\\n 𜺽 \\n%M}"
 
-[widget.clock.actions]
-  scroll_down = "workspace-switch next"
-  scroll_up   = "workspace-switch prev"
+    [widget.clock.actions]
+    scroll_down = "workspace-switch next"
+    scroll_up = "workspace-switch prev"
 
 [widget.media]
-  art_size             = 24
-  capsule              = true
-  capsule_border_width = 0.0
-  capsule_opacity      = 0.0
-  capsule_padding      = 0
-  capsule_radius       = 12
-  hide_when_no_media   = true
-  max_length           = 221
-  peek                 = true
-  rotate_album_art     = true
-  show_progress        = true
-  title_scroll         = "always"
+art_size = 24
+capsule = true
+capsule_border_width = 0.0
+capsule_opacity = 0.0
+capsule_padding = 0
+capsule_radius = 12
+hide_when_no_media = true
+max_length = 221
+peek = true
+rotate_album_art = true
+show_progress = true
+title_scroll = "always"
 
 [widget.network]
-  show_label = false
+show_label = false
 
 [widget.notifications]
-  hide_when_no_unread = true
+hide_when_no_unread = true
 
 [widget.session]
-  color = "secondary"
-  glyph = "snowflake"
+color = "secondary"
+glyph = "snowflake"
 
 [widget.tray]
-  drawer_item_size = 24.0
+drawer_item_size = 24.0
 
 [widget.volume]
-  show_label = false
+show_label = false
 
-[widget.volume.actions]
-  scroll_down = "volume-down 5"
-  scroll_up   = "volume-up 5"
+    [widget.volume.actions]
+    scroll_down = "volume-down 5"
+    scroll_up = "volume-up 5"
 
 [widget.widget]
-  type = "jubii/color-picker:widget"
+type = "jubii/color-picker:widget"
 
 [widget.workspaces]
-  active_pill_size          = 1.8
-  labels_only_when_occupied = true
+active_pill_size = 1.8
+labels_only_when_occupied = true

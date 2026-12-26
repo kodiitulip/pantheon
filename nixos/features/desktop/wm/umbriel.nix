@@ -107,16 +107,16 @@
           };
 
           output = {
-            DP-1 = {
-              mode = "1920x1080@144";
+            # DP-1 = {
+            #   mode = "1920x1080@75";
+            #   focus_at_startup = true;
+            # };
+            "VIE PRECISION 0000000000001" = {
+              mode = "1920x1080@180";
               focus_at_startup = true;
             };
             sunshine = {
               mode = "1280x720@60";
-              position = [
-                1920
-                1080
-              ];
             };
           };
 
