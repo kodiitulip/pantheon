@@ -19,7 +19,6 @@
             "umbriel.toml"
             "${config.programs.umbriel.package}/share/umbriel/effects/window/scanlines/effect.toml"
             "${config.programs.umbriel.package}/share/umbriel/effects/animation/reveal/effect.toml"
-            "${config.programs.umbriel.package}/share/umbriel/effects/cursor/trail/effect.toml"
           ];
 
           general = {
@@ -27,10 +26,7 @@
             xwayland_native_resolution = true;
           };
 
-          effects = {
-            cursor = "trail";
-            in_capture = true;
-          };
+          effects.in_capture = true;
 
           animation = {
             windows_in.effect = "reveal";
@@ -112,19 +108,8 @@
 
           output = {
             DP-1 = {
-              mode = "1920x1080@75";
-              position = [
-                0
-                0
-              ];
+              mode = "1920x1080@180";
               focus_at_startup = true;
-            };
-            HDMI-A-1 = {
-              mode = "1600x900@75";
-              position = [
-                1920
-                180
-              ];
             };
             sunshine = {
               mode = "1280x720@60";
@@ -375,46 +360,8 @@
               repeat = false;
             };
 
-            "Mod+Shift+D" = {
-              action = "submap discord";
-              repeat = false;
-            };
-            "submap[discord],1" = {
-              action = "spawn discord";
-              repeat = false;
-              submap = "reset";
-            };
-            "submap[discord],2" = {
-              action = "spawn vesktop";
-              repeat = false;
-              submap = "reset";
-            };
-            "submap[discord],Escape" = {
-              action = "submap reset";
-              repeat = false;
-            };
-
             "Alt+Tab" = {
               action = "spawn noctalia msg window-switcher";
-              repeat = false;
-            };
-
-            "Mod+D" = {
-              action = "submap screencapture";
-              repeat = false;
-            };
-            "submap[screencapture],1" = {
-              action = "spawn noctalia msg screenshot-fullscreen pick";
-              repeat = false;
-              submap = "reset";
-            };
-            "submap[screencapture],2" = {
-              action = "spawn noctalia msg screenshot-region";
-              repeat = false;
-              submap = "reset";
-            };
-            "submap[screencapture],Escape" = {
-              action = "submap reset";
               repeat = false;
             };
           };
@@ -435,6 +382,10 @@
               blur_optimized = true;
             }
             {
+              default_maximize = true;
+              match.app_id = "^dev.zed.Zed$";
+            }
+            {
               match.is_alone = true;
               default_maximize = true;
             }
@@ -453,7 +404,7 @@
                 "^steam_app_"
                 "[mM]inecraft"
                 "[hH]ytale"
-                "[vV]intage[sS]tory"
+                "[vV]intage\s*[sS]tory"
               ];
               default_output = "sunshine";
               default_workspace = 10;
@@ -488,10 +439,7 @@
               default_floating = true;
             }
             {
-              match.app_id = [
-                "^dev.noctalia.luciole$"
-                "^nemo$"
-              ];
+              match.app_id = [ "^dev.noctalia.luciole$" ];
               default_floating = true;
               default_floating_size = {
                 width = 0.8;
@@ -501,19 +449,22 @@
             {
               match.app_id = [
                 "floating"
-                "^xdg-desktop-portal-gtk$"
-                "^dev.noctalia.Noctalia$"
                 "^dev.noctalia.UmbrielSharePicker$"
+                "^dev.noctalia.Noctalia$"
                 "^org.gnome.FileRoller$"
+                "^dev.noctalia.luciole-chooser$"
+                "^xdg-desktop-portal-gtk$"
                 "pwvucontrol"
-                "[nN]autilus"
-                "g[tT]humb"
               ];
               default_floating = true;
               default_floating_size = {
                 width = 0.5;
                 height = 0.6;
               };
+            }
+            {
+              match.app_id = "kitty";
+              window_effect = "scanlines";
             }
             {
               match.app_id = "^kitty-btop$";
@@ -525,12 +476,9 @@
               };
             }
             {
-              match.app_id = "kitty";
-              window_effect = "scanlines";
-            }
-            {
               match.app_id = "^zen$";
               default_workspace = 1;
+              default_maximize = true;
             }
             {
               match.is_dialog = true;
@@ -552,14 +500,7 @@
             {
               default_floating = true;
               match.app_id = "^steam$";
-              match.title = [
-                "[sS]ettings"
-                "Friend List"
-              ];
-            }
-            {
-              default_maximize = true;
-              match.app_id = "^dev.zed.Zed$";
+              match.title = "^(?!Steam$).*$";
             }
             {
               default_floating = true;
